@@ -1,0 +1,166 @@
+/* High Contrast Mode Styles */
+
+/* Base high contrast styles */
+.contrast-high {
+  /* Increase contrast for borders */
+  --border: 0 0 0;
+  --input: 0 0 0;
+  
+  /* Darker text colors */
+  --foreground: 0 0 0;
+  --card-foreground: 0 0 0;
+  --popover-foreground: 0 0 0;
+  --muted-foreground: 0 0 20%;
+  
+  /* Stronger focus states */
+  --ring: 217 91% 60%;
+}
+
+/* Dark mode high contrast */
+.dark.contrast-high {
+  /* Lighter text for dark mode */
+  --foreground: 0 0 100%;
+  --card-foreground: 0 0 100%;
+  --popover-foreground: 0 0 100%;
+  --muted-foreground: 0 0 80%;
+  
+  /* Lighter borders */
+  --border: 0 0 100%;
+  --input: 0 0 100%;
+  
+  /* Brighter focus */
+  --ring: 217 91% 70%;
+}
+
+/* High contrast specific utilities */
+.contrast-high button:not(:disabled) {
+  @apply border-2 border-current;
+}
+
+.contrast-high input:not(:disabled),
+.contrast-high textarea:not(:disabled),
+.contrast-high select:not(:disabled) {
+  @apply border-2 border-current;
+}
+
+/* Enhanced focus indicators */
+.contrast-high *:focus {
+  @apply outline-4 outline-offset-2;
+}
+
+.contrast-high a:not(.button) {
+  @apply underline underline-offset-4;
+}
+
+.contrast-high .card,
+.contrast-high .modal {
+  @apply border-2 border-current;
+}
+
+/* High contrast table styles */
+.contrast-high table {
+  @apply border-2 border-current;
+}
+
+.contrast-high th,
+.contrast-high td {
+  @apply border border-current;
+}
+
+/* High contrast form elements */
+.contrast-high input[type="checkbox"]:checked,
+.contrast-high input[type="radio"]:checked {
+  @apply bg-current;
+}
+
+/* High contrast icons */
+.contrast-high svg {
+  @apply fill-current stroke-current;
+}
+
+/* Enhanced shadows for depth perception */
+.contrast-high .shadow-sm {
+  @apply shadow-lg;
+}
+
+.contrast-high .shadow {
+  @apply shadow-xl;
+}
+
+/* High contrast badges and tags */
+.contrast-high .badge,
+.contrast-high .tag {
+  @apply border-2 border-current font-bold;
+}
+
+/* High contrast tooltips */
+.contrast-high .tooltip {
+  @apply border-2 border-current bg-current text-background;
+}
+
+/* High contrast navigation */
+.contrast-high .nav-item {
+  @apply border-b-2 border-transparent;
+}
+
+.contrast-high .nav-item.active,
+.contrast-high .nav-item:hover {
+  @apply border-current;
+}
+
+/* High contrast alerts */
+.contrast-high .alert {
+  @apply border-2 border-current;
+}
+
+/* High contrast progress bars */
+.contrast-high .progress-bar {
+  @apply border-2 border-current;
+}
+
+.contrast-high .progress-bar-fill {
+  @apply bg-current;
+}
+
+/* High contrast charts and graphs */
+.contrast-high .chart-line {
+  @apply stroke-[3];
+}
+
+.contrast-high .chart-point {
+  @apply stroke-[2] fill-current;
+}
+
+/* High contrast states */
+.contrast-high .disabled {
+  @apply opacity-60 line-through;
+}
+
+.contrast-high .error {
+  @apply border-error-600 text-error-600;
+}
+
+.contrast-high .warning {
+  @apply border-warning-600 text-warning-600;
+}
+
+.contrast-high .success {
+  @apply border-success-600 text-success-600;
+}
+
+/* Dark mode high contrast specific overrides */
+.dark.contrast-high .disabled {
+  @apply opacity-40;
+}
+
+.dark.contrast-high .error {
+  @apply border-error-400 text-error-400;
+}
+
+.dark.contrast-high .warning {
+  @apply border-warning-400 text-warning-400;
+}
+
+.dark.contrast-high .success {
+  @apply border-success-400 text-success-400;
+}

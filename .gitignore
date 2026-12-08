@@ -1,0 +1,26 @@
+# secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+*.db
+
+# node
+node_modules/
+build/
+coverage/
+
+# editors / OS
+.idea/
+.vscode/
+.DS_Store

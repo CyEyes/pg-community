@@ -1,0 +1,31 @@
+{
+  "short_name": "PrivaGuard",
+  "name": "PrivaGuard Community — DPO Portal",
+  "icons": [
+    {
+      "src": "favicon.ico",
+      "sizes": "64x64 32x32 24x24 16x16",
+      "type": "image/x-icon"
+    },
+    {
+      "src": "favicon.png",
+      "type": "image/png",
+      "sizes": "32x32"
+    },
+    {
+      "src": "privaguard-icon.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "privaguard-logo.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#24487B",
+  "background_color": "#ffffff",
+  "description": "PrivaGuard Community by CyEyes — consent, DSAR and cookie consent management"
+}

@@ -1,0 +1,44 @@
+/* ResizeObserver performance optimization */
+/* This helps prevent ResizeObserver loop errors by optimizing resize operations */
+
+/* Apply CSS containment to prevent layout thrashing */
+.resize-observer-fix {
+  contain: layout style;
+}
+
+/* Add will-change to elements that frequently resize */
+.resize-observer-optimized {
+  will-change: transform;
+}
+
+/* Optimize scrollable containers */
+.scrollable-container {
+  contain: strict;
+  will-change: scroll-position;
+}
+
+/* Apply to frequently resizing components */
+.dashboard-widget,
+.table-container,
+.chart-container {
+  contain: layout;
+  will-change: transform;
+}
+
+/* Optimize modals and overlays */
+.modal-content,
+.overlay-content {
+  contain: layout style;
+  will-change: transform;
+}
+
+/* Global optimization for flex containers */
+.flex-container {
+  contain: layout;
+}
+
+/* Optimize grid layouts */
+.grid-container {
+  contain: strict;
+  will-change: transform;
+}
