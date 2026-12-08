@@ -32,6 +32,11 @@
 > chia sẻ cho mục đích phi thương mại. Mọi hình thức kinh doanh đều cần giấy phép thương mại từ CyEyes — **xinchao@cyeyes.io**.
 > Xem chi tiết tại [License / Giấy phép](#license--giấy-phép).
 
+<p align="center">
+  <img src="docs/assets/screenshot-dashboard.png" alt="PrivaGuard Community — DPO Portal dashboard / Bảng điều khiển DPO Portal" width="900">
+  <br><sub>DPO Portal — dashboard (Tiếng Việt). Enterprise modules are shown locked 🔒 / Các phân hệ Enterprise hiển thị dạng khoá 🔒</sub>
+</p>
+
 ---
 
 <a id="english"></a>
