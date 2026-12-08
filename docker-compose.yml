@@ -22,7 +22,7 @@ services:
 
   api:
     build: ./backend
-    image: privaguard-community-api:latest
+    image: ${API_IMAGE:-anhnlqce/pg-community:api-1.0.0}
     restart: unless-stopped
     depends_on:
       db:
@@ -46,7 +46,7 @@ services:
 
   web:
     build: ./frontend/dpo-portal
-    image: privaguard-community-web:latest
+    image: ${WEB_IMAGE:-anhnlqce/pg-community:web-1.0.0}
     restart: unless-stopped
     depends_on:
       api:

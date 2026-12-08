@@ -16,6 +16,7 @@
   <a href="LICENSE"><img alt="License" src="https://img.shields.io/badge/license-PolyForm%20Noncommercial%201.0.0-orange"></a>
   <img alt="Python" src="https://img.shields.io/badge/python-3.12-informational">
   <img alt="React" src="https://img.shields.io/badge/react-18-informational">
+  <a href="https://hub.docker.com/r/anhnlqce/pg-community"><img alt="Docker Hub" src="https://img.shields.io/badge/docker-anhnlqce%2Fpg--community-2496ED?logo=docker&logoColor=white"></a>
   <img alt="i18n" src="https://img.shields.io/badge/i18n-vi%20%7C%20en%20%7C%20ko%20%7C%20zh-success">
 </p>
 
@@ -146,8 +147,9 @@ make env                  # or: cp .env.example .env and fill it in
 #    ADMIN_PASSWORD=...           (empty: a random one is generated and printed to the log)
 #    PUBLIC_BASE_URL=https://privacy.yourcompany.com
 
-# 3. Build and run
-docker compose up -d --build
+# 3. Run with the prebuilt images from Docker Hub
+docker compose pull && docker compose up -d
+#    …or build from source instead:  docker compose up -d --build
 docker compose ps         # wait until api and web are healthy
 ```
 
@@ -189,6 +191,7 @@ All settings live in `.env` (template: [`.env.example`](.env.example)).
 | `DSAR_DEFAULT_SLA_HOURS` | `72` | SLA for requests not attached to a form |
 | `ACCESS_TOKEN_EXPIRE_MINUTES` | `60` | Access token lifetime (refresh token: 7 days) |
 | `LOG_LEVEL` | `INFO` | Log level |
+| `API_IMAGE` / `WEB_IMAGE` | `anhnlqce/pg-community:api-1.0.0` / `…:web-1.0.0` | Docker images to run ([Docker Hub](https://hub.docker.com/r/anhnlqce/pg-community)) |
 
 Public endpoints (`/api/v1/cookies/public/*`, `/api/v1/dsar/public/*`, `/sdk/*`) accept any origin; restrictions are enforced per domain / per form through `allowed_origins`.
 
@@ -412,8 +415,9 @@ make env                  # hoặc: cp .env.example .env rồi tự điền
 #    ADMIN_PASSWORD=...           (để trống: hệ thống sinh ngẫu nhiên và in ra log)
 #    PUBLIC_BASE_URL=https://privacy.congty.vn
 
-# 3. Dựng và chạy
-docker compose up -d --build
+# 3. Chạy bằng image dựng sẵn trên Docker Hub
+docker compose pull && docker compose up -d
+#    …hoặc tự build từ mã nguồn:  docker compose up -d --build
 docker compose ps         # chờ api và web ở trạng thái healthy
 ```
 
@@ -455,6 +459,7 @@ Mọi cấu hình nằm trong `.env` (mẫu: [`.env.example`](.env.example)).
 | `DSAR_DEFAULT_SLA_HOURS` | `72` | SLA cho yêu cầu không gắn biểu mẫu |
 | `ACCESS_TOKEN_EXPIRE_MINUTES` | `60` | Thời hạn access token (refresh token: 7 ngày) |
 | `LOG_LEVEL` | `INFO` | Mức log |
+| `API_IMAGE` / `WEB_IMAGE` | `anhnlqce/pg-community:api-1.0.0` / `…:web-1.0.0` | Image Docker được dùng ([Docker Hub](https://hub.docker.com/r/anhnlqce/pg-community)) |
 
 Các endpoint công khai (`/api/v1/cookies/public/*`, `/api/v1/dsar/public/*`, `/sdk/*`) chấp nhận mọi origin; việc giới hạn được thực hiện theo từng tên miền / biểu mẫu qua `allowed_origins`.
 
