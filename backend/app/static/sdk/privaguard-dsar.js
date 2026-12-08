@@ -1,6 +1,6 @@
 /*!
  * PrivaGuard Community — DSAR request widget
- * (c) CyEyes — Apache-2.0
+ * (c) CyEyes — PolyForm Noncommercial 1.0.0
  *
  * Usage:
  *   <div id="pg-dsar"></div>

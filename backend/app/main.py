@@ -31,7 +31,7 @@ PUBLIC_PREFIXES = (
 )
 
 DESCRIPTION = """
-**PrivaGuard Community Edition** — open-source consent, DSAR and cookie consent
+**PrivaGuard Community Edition** — source-available (PolyForm Noncommercial 1.0.0) consent, DSAR and cookie consent
 management by [CyEyes](https://cyeyes.io).
 
 * **DPO API** (`Authorization: Bearer <token>` from `POST /api/v1/auth/login`):
@@ -65,7 +65,7 @@ app = FastAPI(
     version=VERSION,
     lifespan=lifespan,
     contact={"name": "CyEyes", "email": "xinchao@cyeyes.io", "url": "https://cyeyes.io"},
-    license_info={"name": "Apache-2.0", "url": "https://www.apache.org/licenses/LICENSE-2.0"},
+    license_info={"name": "PolyForm-Noncommercial-1.0.0", "url": "https://polyformproject.org/licenses/noncommercial/1.0.0"},
 )
 app.add_exception_handler(AppError, app_error_handler)
 

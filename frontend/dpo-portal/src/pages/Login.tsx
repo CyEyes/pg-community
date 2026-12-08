@@ -95,7 +95,7 @@ const Login: React.FC = () => {
             </label>
             {error && <div role="alert" className="rounded-md bg-red-50 border border-red-200 px-3 py-2 text-sm text-red-700">{error}</div>}
             <Button type="submit" fullWidth loading={busy}>{t('pgc.login.submit')}</Button>
-            <p className="text-xs text-neutral-500 text-center">{t('pgc.edition.communityShort')} · Apache-2.0</p>
+            <p className="text-xs text-neutral-500 text-center">{t('pgc.edition.communityShort')} · PolyForm Noncommercial</p>
           </form>
         </div>
       </div>

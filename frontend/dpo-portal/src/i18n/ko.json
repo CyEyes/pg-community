@@ -334,7 +334,7 @@
   "pgc.login.feature.consent": "다채널 OpenAPI 기반 동의 관리",
   "pgc.login.feature.cookie": "쿠키 배너 디자인 및 임베드 스크립트",
   "pgc.login.feature.dsar": "DSAR 양식 디자인 및 티켓 처리",
-  "pgc.login.heroText": "시행령 13/2023 및 GDPR을 준수하는 오픈소스 동의·정보주체 요청·쿠키 동의 관리.",
+  "pgc.login.heroText": "시행령 13/2023 및 GDPR을 준수하는 소스 공개형 동의·정보주체 요청·쿠키 동의 관리 (비상업적 용도 무료).",
   "pgc.login.heroTitle": "실용적인 개인정보 보호",
   "pgc.login.submit": "로그인",
   "pgc.login.subtitle": "관리자가 발급한 계정을 사용하세요.",

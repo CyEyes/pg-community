@@ -1,7 +1,17 @@
 PrivaGuard Community Edition
-Copyright 2026 CyEyes (https://cyeyes.io)
+Required Notice: Copyright 2026 CyEyes (https://cyeyes.io)
 
-This product is the open-source Community edition of PrivaGuard, the personal
-data protection platform developed by CyEyes. "PrivaGuard" and "CyEyes" and
-their logos are trademarks of CyEyes and are not licensed under Apache-2.0
-except as required to describe the origin of the software.
+Licensed under the PolyForm Noncommercial License 1.0.0 (see LICENSE or
+https://polyformproject.org/licenses/noncommercial/1.0.0).
+
+Commercial use — including selling, reselling, hosting as a paid service (SaaS),
+bundling into a commercial product, or offering paid services built on this
+software — requires a separate commercial license from CyEyes:
+xinchao@cyeyes.io
+
+"PrivaGuard", "CyEyes" and their logos are trademarks of CyEyes. This license
+does not grant any right to use them except to truthfully describe the origin
+of the software.
+
+Third-party dependencies (Python and npm packages) are distributed under their
+own licenses.

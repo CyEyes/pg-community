@@ -334,7 +334,7 @@
   "pgc.login.feature.consent": "Consent management with a multi-channel OpenAPI",
   "pgc.login.feature.cookie": "Cookie banner designer and embed script",
   "pgc.login.feature.dsar": "DSAR form designer and ticket handling",
-  "pgc.login.heroText": "Open-source consent, data subject request and cookie consent management — compliant with Decree 13/2023 and GDPR.",
+  "pgc.login.heroText": "Source-available consent, data subject request and cookie consent management, free for noncommercial use — compliant with Decree 13/2023 and GDPR.",
   "pgc.login.heroTitle": "Personal data protection, made practical",
   "pgc.login.submit": "Sign in",
   "pgc.login.subtitle": "Use the account created by your administrator.",

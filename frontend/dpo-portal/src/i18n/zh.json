@@ -334,7 +334,7 @@
   "pgc.login.feature.consent": "通过 OpenAPI 多渠道集成的同意管理",
   "pgc.login.feature.cookie": "Cookie 横幅设计与嵌入脚本",
   "pgc.login.feature.dsar": "DSAR 表单设计与工单处理",
-  "pgc.login.heroText": "开源的同意、数据主体请求和 Cookie 同意管理 —— 符合第 13/2023 号法令和 GDPR。",
+  "pgc.login.heroText": "源代码公开的同意、数据主体请求和 Cookie 同意管理（非商业用途免费）—— 符合第 13/2023 号法令和 GDPR。",
   "pgc.login.heroTitle": "切实可行的个人数据保护",
   "pgc.login.submit": "登录",
   "pgc.login.subtitle": "请使用管理员分配的账户。",

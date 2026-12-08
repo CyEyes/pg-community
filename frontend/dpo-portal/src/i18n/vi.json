@@ -334,7 +334,7 @@
   "pgc.login.feature.consent": "Quản lý đồng thuận, tích hợp đa kênh qua OpenAPI",
   "pgc.login.feature.cookie": "Thiết kế banner cookie và script nhúng",
   "pgc.login.feature.dsar": "Thiết kế biểu mẫu và xử lý ticket DSAR",
-  "pgc.login.heroText": "Quản lý đồng thuận, yêu cầu của chủ thể dữ liệu và cookie consent mã nguồn mở — tuân thủ NĐ 13/2023 và GDPR.",
+  "pgc.login.heroText": "Quản lý đồng thuận, yêu cầu của chủ thể dữ liệu và cookie consent mã nguồn công khai, miễn phí cho mục đích phi thương mại — tuân thủ NĐ 13/2023 và GDPR.",
   "pgc.login.heroTitle": "Bảo vệ dữ liệu cá nhân, đơn giản và thực tế",
   "pgc.login.submit": "Đăng nhập",
   "pgc.login.subtitle": "Dùng tài khoản do quản trị viên cấp.",

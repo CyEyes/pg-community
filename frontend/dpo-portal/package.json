@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "description": "PrivaGuard Community — DPO Portal (consent, DSAR, cookie consent) by CyEyes",
-  "license": "Apache-2.0",
+  "license": "PolyForm-Noncommercial-1.0.0",
   "dependencies": {
     "@fontsource/inter": "5.3.0",
     "@fontsource/montserrat": "5.3.0",
