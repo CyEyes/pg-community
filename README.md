@@ -9,7 +9,8 @@
 <p align="center">
   <b>Consent, Data Subject Request (DSAR) &amp; Cookie Consent management</b> — by <a href="https://cyeyes.io">CyEyes</a><br>
   <i>Quản lý đồng thuận, yêu cầu của chủ thể dữ liệu (DSAR) và cookie consent</i><br>
-  Decree 13/2023/NĐ-CP · Decree 356/2025/NĐ-CP · GDPR
+  PDP Law 91/2025/QH15 · Decree 356/2025/NĐ-CP (replaces Decree 13/2023, in force 01/01/2026) · Decree 330/2026/NĐ-CP (penalties, from 19/08/2026) · GDPR<br>
+  <i>Luật BVDLCN 91/2025/QH15 · NĐ 356/2025/NĐ-CP (thay thế NĐ 13/2023, hiệu lực 01/01/2026) · NĐ 330/2026/NĐ-CP (xử phạt, từ 19/08/2026) · GDPR</i>
 </p>
 
 <p align="center">

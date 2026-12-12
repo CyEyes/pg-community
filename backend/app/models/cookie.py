@@ -6,7 +6,8 @@ cookie scanner are Enterprise features.
 
 Legal mapping (see changenotes/2026-05-10-cookie-service-split-brd.md):
 - Bộ Quy định nội bộ Đ.16, Đ.17, Đ.18, Đ.19, Đ.20
-- NĐ 13/2023/NĐ-CP Đ.11; NĐ 356/2025 Đ.11
+- PDP Law 91/2025/QH15 and NĐ 356/2025/NĐ-CP (in force 01/01/2026; NĐ 356 replaced
+  NĐ 13/2023/NĐ-CP, whose Đ.11 this was first mapped to); NĐ 356/2025 Đ.11
 - GDPR Art. 7, ePrivacy Art. 5(3)
 - EDPB 05/2020, CNIL 2020-091, Google Consent Mode v2, IAB TCF 2.2, GPC
 """

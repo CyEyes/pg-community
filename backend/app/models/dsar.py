@@ -4,8 +4,9 @@ Simplified fork of PrivaGuard request-service: a DPO designs one or more request
 forms (fields, request types, branding, SLA), publishes them as a public page or
 an embeddable widget, and works the resulting tickets.
 
-Legal mapping: NĐ 13/2023/NĐ-CP Đ.9–17 (data subject rights), Đ.26 (request
-content); GDPR Art. 12–22.
+Legal mapping: PDP Law 91/2025/QH15 and NĐ 356/2025/NĐ-CP (data subject rights and
+requests; in force 01/01/2026, replacing NĐ 13/2023/NĐ-CP Đ.9–17 and Đ.26 this was first
+mapped to); GDPR Art. 12–22.
 """
 import uuid
 

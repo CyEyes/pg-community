@@ -145,7 +145,7 @@ def delete_domain(domain_id: UUID, db: Session = Depends(get_db_session)):
     obj = db.query(CookieDomain).filter(CookieDomain.id == domain_id).first()
     if not obj:
         raise AppError(404, "common.not_found", resource="cookie_domain")
-    # Consent records are the proof of consent (NĐ 13/2023 Đ.11, GDPR Art. 7(1));
+    # Consent records are the proof of consent (PDP Law 91/2025, NĐ 356/2025; GDPR Art. 7(1));
     # deleting the domain used to cascade them away (N14). A domain that has
     # any is archived instead: the public SDK endpoints then answer 410 and
     # the records stay readable and exportable.

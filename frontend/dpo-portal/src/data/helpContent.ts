@@ -24,7 +24,7 @@ export const HELP_ARTICLES: HelpArticle[] = [
       zh: '快速入门',
     },
     body: {
-      vi: `PrivaGuard Community giúp DPO quản lý **đồng thuận**, **yêu cầu của chủ thể dữ liệu (DSAR)** và **cookie consent** theo NĐ 13/2023/NĐ-CP và GDPR.
+      vi: `PrivaGuard Community giúp DPO quản lý **đồng thuận**, **yêu cầu của chủ thể dữ liệu (DSAR)** và **cookie consent** theo Luật Bảo vệ dữ liệu cá nhân 91/2025/QH15, NĐ 356/2025/NĐ-CP (thay thế NĐ 13/2023) và GDPR.
 
 **5 bước đầu tiên**
 1. Đăng nhập bằng tài khoản quản trị khởi tạo (xem log container \`api\` nếu chưa đặt \`ADMIN_PASSWORD\`) và **đổi mật khẩu** tại *Cài đặt → Bảo mật*.
@@ -34,7 +34,7 @@ export const HELP_ARTICLES: HelpArticle[] = [
 5. Vào *Cài đặt → API keys*, tạo key cho từng kênh (web, app, tổng đài…) để tích hợp qua OpenAPI.
 
 Tài liệu API tương tác: \`/docs\` (Swagger) và \`/redoc\` trên địa chỉ API.`,
-      en: `PrivaGuard Community helps the DPO manage **consents**, **data subject requests (DSAR)** and **cookie consent** under Vietnam's Decree 13/2023 and the GDPR.
+      en: `PrivaGuard Community helps the DPO manage **consents**, **data subject requests (DSAR)** and **cookie consent** under Vietnam's PDP Law 91/2025/QH15 and Decree 356/2025/NĐ-CP (which replaced Decree 13/2023), and the GDPR.
 
 **First five steps**
 1. Sign in with the bootstrap admin (see the \`api\` container log if \`ADMIN_PASSWORD\` was not set) and **change the password** in *Settings → Security*.
@@ -44,7 +44,7 @@ Tài liệu API tương tác: \`/docs\` (Swagger) và \`/redoc\` trên địa ch
 5. Open *Settings → API keys* and create one key per channel (web, app, call centre…) to integrate through OpenAPI.
 
 Interactive API docs: \`/docs\` (Swagger) and \`/redoc\` on the API address.`,
-      ko: `PrivaGuard Community는 DPO가 베트남 시행령 13/2023 및 GDPR에 따라 **동의**, **정보주체 요청(DSAR)**, **쿠키 동의**를 관리하도록 돕습니다.
+      ko: `PrivaGuard Community는 DPO가 베트남 개인정보보호법 91/2025/QH15 및 시행령 356/2025(시행령 13/2023 대체), GDPR에 따라 **동의**, **정보주체 요청(DSAR)**, **쿠키 동의**를 관리하도록 돕습니다.
 
 **처음 5단계**
 1. 초기 관리자 계정으로 로그인하고(\`ADMIN_PASSWORD\`를 설정하지 않았다면 \`api\` 컨테이너 로그 확인) *설정 → 보안*에서 **비밀번호를 변경**합니다.
@@ -54,7 +54,7 @@ Interactive API docs: \`/docs\` (Swagger) and \`/redoc\` on the API address.`,
 5. *설정 → API 키*에서 채널(웹, 앱, 콜센터 등)별 키를 만들어 OpenAPI로 연동합니다.
 
 대화형 API 문서: API 주소의 \`/docs\`(Swagger), \`/redoc\`.`,
-      zh: `PrivaGuard 社区版帮助 DPO 按照越南第 13/2023 号法令和 GDPR 管理**同意**、**数据主体请求（DSAR）**和 **Cookie 同意**。
+      zh: `PrivaGuard 社区版帮助 DPO 按照越南《个人数据保护法》第 91/2025/QH15 号、第 356/2025 号法令（取代第 13/2023 号法令）和 GDPR 管理**同意**、**数据主体请求（DSAR）**和 **Cookie 同意**。
 
 **前五步**
 1. 使用初始管理员登录（若未设置 \`ADMIN_PASSWORD\`，请查看 \`api\` 容器日志），并在 *设置 → 安全* 中**修改密码**。
@@ -432,10 +432,10 @@ docker compose up -d --build
     group: 'kb',
     title: { vi: 'Hạn xử lý DSAR được tính thế nào?', en: 'How is the DSAR due date computed?', ko: 'DSAR 기한은 어떻게 계산되나요?', zh: 'DSAR 截止时间如何计算？' },
     body: {
-      vi: 'Hạn = thời điểm tiếp nhận + **SLA (giờ)** của biểu mẫu (mặc định 72 giờ theo NĐ 13/2023). Yêu cầu tạo thủ công/qua API không gắn biểu mẫu dùng `DSAR_DEFAULT_SLA_HOURS`. DPO có thể sửa hạn qua API (`due_at`). Trạng thái *Cần bổ sung* **không dừng** đồng hồ. Bản Enterprise hỗ trợ SLA theo loại yêu cầu, gia hạn có lý do và nhắc hạn qua email.',
-      en: 'Due = intake time + the form **SLA (hours)** (72 hours by default, per Decree 13/2023). Manual/API requests without a form use `DSAR_DEFAULT_SLA_HOURS`. The DPO can change it through the API (`due_at`). *Needs info* does **not** pause the clock. Enterprise adds per-type SLAs, justified extensions and e-mail reminders.',
-      ko: '기한 = 접수 시각 + 양식의 **SLA(시간)**(시행령 13/2023에 따라 기본 72시간). 양식 없이 수동/API로 만든 요청은 `DSAR_DEFAULT_SLA_HOURS`를 사용합니다. DPO는 API(`due_at`)로 변경할 수 있습니다. *추가 정보 필요* 상태에서도 시간은 **멈추지 않습니다**. Enterprise는 유형별 SLA, 사유 있는 연장, 이메일 알림을 제공합니다.',
-      zh: '截止时间 = 受理时间 + 表单 **SLA（小时）**（依第 13/2023 号法令默认 72 小时）。未关联表单的手动/API 请求使用 `DSAR_DEFAULT_SLA_HOURS`。DPO 可通过 API（`due_at`）修改。*需补充信息* 状态**不会暂停**计时。企业版提供按类型 SLA、附理由延期和邮件提醒。',
+      vi: 'Hạn = thời điểm tiếp nhận + **SLA (giờ)** của biểu mẫu (mặc định 72 giờ — mặc định của sản phẩm; thời hạn luật định xem Luật 91/2025/QH15 và NĐ 356/2025/NĐ-CP). Yêu cầu tạo thủ công/qua API không gắn biểu mẫu dùng `DSAR_DEFAULT_SLA_HOURS`. DPO có thể sửa hạn qua API (`due_at`). Trạng thái *Cần bổ sung* **không dừng** đồng hồ. Bản Enterprise hỗ trợ SLA theo loại yêu cầu, gia hạn có lý do và nhắc hạn qua email.',
+      en: 'Due = intake time + the form **SLA (hours)** (72 hours by default — a product default; for statutory deadlines see the PDP Law 91/2025/QH15 and Decree 356/2025/NĐ-CP). Manual/API requests without a form use `DSAR_DEFAULT_SLA_HOURS`. The DPO can change it through the API (`due_at`). *Needs info* does **not** pause the clock. Enterprise adds per-type SLAs, justified extensions and e-mail reminders.',
+      ko: '기한 = 접수 시각 + 양식의 **SLA(시간)**(기본 72시간 — 제품 기본값; 법정 기한은 개인정보보호법 91/2025/QH15 및 시행령 356/2025 참조). 양식 없이 수동/API로 만든 요청은 `DSAR_DEFAULT_SLA_HOURS`를 사용합니다. DPO는 API(`due_at`)로 변경할 수 있습니다. *추가 정보 필요* 상태에서도 시간은 **멈추지 않습니다**. Enterprise는 유형별 SLA, 사유 있는 연장, 이메일 알림을 제공합니다.',
+      zh: '截止时间 = 受理时间 + 表单 **SLA（小时）**（默认 72 小时，为产品默认值；法定期限见《个人数据保护法》第 91/2025/QH15 号和第 356/2025 号法令）。未关联表单的手动/API 请求使用 `DSAR_DEFAULT_SLA_HOURS`。DPO 可通过 API（`due_at`）修改。*需补充信息* 状态**不会暂停**计时。企业版提供按类型 SLA、附理由延期和邮件提醒。',
     },
   },
   {
