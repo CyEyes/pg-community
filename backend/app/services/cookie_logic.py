@@ -37,7 +37,7 @@ logger = logging.getLogger(__name__)
 # Helpers
 # ====================================================================
 def truncate_ip(ip: Optional[str]) -> Optional[str]:
-    """Privacy-by-design: truncate IPv4 /24 or IPv6 /48 (NĐ 13 Đ.3)."""
+    """Privacy-by-design: truncate IPv4 /24 or IPv6 /48 (data minimisation, PDP Law 91/2025)."""
     if not ip:
         return None
     ip = ip.split(",")[0].strip()

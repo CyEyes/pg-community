@@ -1,5 +1,5 @@
 // PrivaGuard DPO portal — Cookie Consent Management page.
-// Legal mapping (Bộ Quy định nội bộ Đ.16, Đ.17, Đ.18, Đ.19; NĐ 13/2023 Đ.11; NĐ 356/2025 Đ.11)
+// Legal mapping (Bộ Quy định nội bộ Đ.16, Đ.17, Đ.18, Đ.19; Luật 91/2025/QH15; NĐ 356/2025 Đ.11 — replaced NĐ 13/2023)
 // — see changenotes/2026-05-10-cookie-consent-brd.md
 
 import React, { useEffect, useMemo, useState } from 'react';
@@ -386,7 +386,7 @@ const CategoriesTab: React.FC<{ domain: CookieDomain }> = ({ domain }) => {
       </table>
       <p className="text-xs text-slate-500 dark:text-gray-400 mt-2">
         Mỗi danh mục cookie tương ứng một <strong>mục đích xử lý</strong> riêng (Bộ Quy định Đ.17). Cookie thuộc
-        nhóm "Bắt buộc" không thể tắt; các nhóm khác mặc định <em>opt-out</em> để tuân thủ NĐ 13 Đ.11(1) và GDPR Recital 32.
+        nhóm "Bắt buộc" không thể tắt; các nhóm khác mặc định <em>opt-out</em> theo yêu cầu về sự đồng ý của Luật Bảo vệ dữ liệu cá nhân 91/2025/QH15, NĐ 356/2025/NĐ-CP và GDPR Recital 32.
       </p>
     </div>
   );

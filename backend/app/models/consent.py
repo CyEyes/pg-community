@@ -4,7 +4,8 @@ Simplified fork of PrivaGuard consent-service: one controller per installation,
 data subjects are identified by an external `subject_ref` (customer number,
 CIF, user id...) supplied by the integrating channel.
 
-Legal mapping: NĐ 13/2023/NĐ-CP Đ.11–12 (consent and withdrawal), GDPR Art. 7.
+Legal mapping: PDP Law 91/2025/QH15 and NĐ 356/2025/NĐ-CP (consent and withdrawal; they
+replaced NĐ 13/2023/NĐ-CP Đ.11–12 on 01/01/2026), GDPR Art. 7.
 """
 import uuid
 
